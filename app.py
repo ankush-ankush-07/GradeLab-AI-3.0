@@ -1,7 +1,7 @@
 """GradeLab AI 3.0 - local Flask server. Run python app.py."""
 
 from learning import ROOT, Lab, RealStudy, FEATURES, validate
-import re, csv, io, json, secrets, sqlite3, sys, threading, webbrowser
+import os, re, csv, io, json, secrets, sqlite3, sys, threading, webbrowser
 from datetime import timedelta
 from flask import Flask, request, session, jsonify, g, send_file, abort
 from werkzeug.security import generate_password_hash, check_password_hash
@@ -10,13 +10,13 @@ from exports import report, workbook, read_rows
 
 app = Flask(__name__)
 app.config.update(
-    SECRET_KEY=secrets.token_hex(32),
+    SECRET_KEY=os.environ.get("GRADELAB_SECRET_KEY") or secrets.token_hex(32),
     SESSION_COOKIE_SAMESITE="Strict",
     SESSION_COOKIE_HTTPONLY=True,
     MAX_CONTENT_LENGTH=2_000_000,
     PERMANENT_SESSION_LIFETIME=timedelta(hours=6),
     DATABASE=ROOT / "gradelab.sqlite3",
-    TRUSTED_HOSTS=["127.0.0.1", "localhost"],
+    TRUSTED_HOSTS=["127.0.0.1", "localhost", ".onrender.com"],
 )
 install_phone(app)
 OWNER_CODE = secrets.token_hex(6)
