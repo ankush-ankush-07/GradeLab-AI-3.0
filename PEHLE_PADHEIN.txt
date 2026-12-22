@@ -1,0 +1,33 @@
+GRADELAB AI 3.0  |  Pehle yeh padhein
+======================================
+
+1. ZIP par right-click karke Extract All karein.
+2. Laptop par Python 3.13 (64-bit) hona chahiye. Pehli baar internet chahiye.
+3. Purane GradeLab 2.0 / 2.1 ka data chahiye toh purana server band karein.
+   gradelab.sqlite3 ka backup rakhein. Naya app pehli baar chalane se
+   PEHLE uski copy app.py ke paas rakhein. Existing database overwrite na karein.
+
+LAPTOP
+  START.bat double-click karein. Terminal khula rakhein.
+  Agar Chrome khud nahi khula, http://127.0.0.1:5000 open karein.
+
+LAPTOP + MOBILE
+  START.bat aur MOBILE.bat mein se koi EK chalayein.
+  Laptop aur phone ko ek hi private Wi-Fi par rakhein.
+  Laptop par MOBILE.bat chala kar login page ka QR phone se scan karein.
+  QR na chale toh terminal ka Student link phone mein kholein aur code daalein.
+  Phone par 127.0.0.1 kaam nahi karega.
+  Sirf demo data aur alag demo password use karein. Network HTTP hai.
+  Phone se student login hi karein. Admin / Teacher ka login laptop par hota hai.
+
+STUDENT KA PEHLA DEMO
+  Hindi ke liye upar Hindi button dabayein.
+  Create student account -> naam, naya enrollment ID, semester, username aur password.
+  Continue -> Fill demo values -> Create account & sign in.
+  Predict my marks -> 3 steps -> Save to my progress.
+  Subjects mein apne subjects bharein. More se Study plan, Attendance, Reports dekhein.
+  How to use mein tutorial dobara chala sakte hain.
+
+Koi default password nahi hai. Pehle se account hai toh Sign in karein.
+App band karne ke liye terminal mein Ctrl+C dabayein.
+Problem aaye toh terminal ka error bhejein. Password, owner code aur QR chhupa dein.
