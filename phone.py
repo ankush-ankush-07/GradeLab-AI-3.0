@@ -29,6 +29,7 @@ def install_phone(app):
     @app.before_request
     def student_access():
         if not remote():return
+        if app.config.get("PUBLIC_DEPLOYMENT"):return
         if not app.config['PHONE_URL']:abort(403)
         if request.endpoint in ('static','status','index','connect_phone'):return
         if not session.get('paired'):abort(403)
